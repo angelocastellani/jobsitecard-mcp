@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobsitecard": {
+      "type": "http",
+      "url": "https://jobsitecard.com/mcp?src=plugin"
+    }
+  }
+}

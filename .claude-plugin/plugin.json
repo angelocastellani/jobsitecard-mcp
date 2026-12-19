@@ -1,0 +1,19 @@
+{
+  "name": "jobsitecard",
+  "version": "1.0.0",
+  "description": "Which safety card a U.S. job needs (OSHA 10/30, NYC SST, forklift), with the law and course prices.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@jobsitecard.com"
+  },
+  "homepage": "https://jobsitecard.com/agents",
+  "privacyPolicyUrl": "https://jobsitecard.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/jobsitecard-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "jobsitecard",
+    "osha-card-requirements"
+  ]
+}

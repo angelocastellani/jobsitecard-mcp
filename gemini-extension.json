@@ -1,0 +1,11 @@
+{
+  "name": "jobsitecard",
+  "version": "1.0.0",
+  "description": "Which safety card a U.S. job needs (OSHA 10/30, NYC SST, forklift), with the law and course prices.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "jobsitecard": {
+      "httpUrl": "https://jobsitecard.com/mcp?src=gemini"
+    }
+  }
+}
